@@ -1,0 +1,351 @@
+/* Styles de la page des employes */
+.page-employes {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: #dcfce7;
+}
+
+.page-employes-main {
+    flex: 1;
+    padding: 1.5rem 2rem;
+}
+
+.page-employes-title {
+    margin-bottom: 1.5rem;
+    text-align: center;
+    font-size: 1.25rem;
+    font-weight: 600;
+}
+
+.employes-table {
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    background-color: #ffffff;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.employes-table thead tr {
+    border-bottom: 1px solid #e5e7eb;
+    text-align: left;
+}
+
+.employes-table th,
+.employes-table td {
+    padding: 0.75rem 1.5rem;
+}
+
+.employes-table th {
+    font-weight: 600;
+}
+
+.employes-table tbody tr {
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.employes-table tbody tr:hover {
+    background-color: #f9fafb;
+}
+
+.employes-action-link {
+    display: inline-block;
+    border-radius: 0.25rem;
+    background-color: #22c55e;
+    padding: 0.375rem 1rem;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background-color 0.2s ease;
+}
+
+.employes-action-link:hover {
+    background-color: #16a34a;
+}
+
+/* Styles de la page profil employe */
+.show-nav-links {
+    margin-bottom: 1rem;
+    font-size: 1.125rem;
+    color: #1f2937;
+}
+
+.show-nav-links a {
+    color: #1f2937;
+    text-decoration: none;
+}
+
+.show-nav-links a:hover {
+    text-decoration: underline;
+}
+
+.show-nav-links span {
+    margin: 0 0.35rem;
+}
+
+.show-page-title {
+    margin: 0 0 1rem;
+    font-size: 1.85rem;
+    font-weight: 700;
+    text-decoration: underline;
+    color: #111827;
+}
+
+.show-info-card {
+    margin-bottom: 1rem;
+    border: 1px dashed #9ca3af;
+    background-color: #dbeafe;
+    padding: 0.5rem;
+    width: min(100%, 620px);
+}
+
+.show-info-card h3 {
+    margin: 0 0 0.5rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.show-info-table {
+    width: 100%;
+    max-width: 560px;
+    border-collapse: collapse;
+    background-color: #ffffff;
+}
+
+.show-info-table th,
+.show-info-table td {
+    border: 1px solid #6b7280;
+    padding: 0.5rem 0.6rem;
+    text-align: left;
+}
+
+.show-info-table th {
+    width: 30%;
+    background-color: #e5e7eb;
+    font-weight: 700;
+}
+
+.show-activity-section h3 {
+    margin: 0 0 0.75rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-decoration: underline;
+    color: #111827;
+}
+
+.show-status-line {
+    margin: 0 0 0.9rem;
+    font-size: 1.1rem;
+}
+
+.show-status-line strong {
+    margin-right: 0.4rem;
+}
+
+.show-alert {
+    width: min(100%, 620px);
+    margin: 0 0 1rem;
+    padding: 0.6rem 0.8rem;
+    border: 1px solid;
+    font-weight: 600;
+}
+
+.show-alert p {
+    margin: 0;
+}
+
+.show-alert p + p {
+    margin-top: 0.35rem;
+}
+
+.show-alert-success {
+    background-color: #dcfce7;
+    border-color: #22c55e;
+    color: #166534;
+}
+
+.show-alert-error {
+    background-color: #fee2e2;
+    border-color: #ef4444;
+    color: #991b1b;
+}
+
+.show-vehicle-search-row {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    margin-bottom: 0.8rem;
+    flex-wrap: wrap;
+}
+
+.show-vehicle-search-row label {
+    text-decoration: underline;
+    font-size: 1.05rem;
+}
+
+.show-vehicle-search-row input {
+    border: 1px solid #9ca3af;
+    padding: 0.4rem 0.5rem;
+    min-width: 180px;
+    background-color: #ffffff;
+}
+
+.show-vehicle-search-row button {
+    border: 1px solid #c4b16f;
+    background-color: #f5e8bf;
+    padding: 0.4rem 0.75rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.show-vehicle-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.show-add-car-form {
+    width: min(100%, 460px);
+    margin-top: 0.4rem;
+    border: 1px solid #9ca3af;
+    background-color: #f9fafb;
+    padding: 0.8rem;
+}
+
+.show-add-car-form h4 {
+    margin: 0 0 0.75rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.show-form-row {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    margin-bottom: 0.75rem;
+}
+
+.show-form-row label {
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.show-form-row input {
+    border: 1px solid #9ca3af;
+    background-color: #ffffff;
+    padding: 0.45rem 0.5rem;
+}
+
+.show-add-car-btn {
+    border: none;
+    border-radius: 0.25rem;
+    background-color: #22c55e;
+    padding: 0.5rem 0.9rem;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.show-add-car-btn:hover {
+    background-color: #16a34a;
+}
+
+.show-vehicle-item {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    font-size: 1.6rem;
+}
+
+.show-mini-btn {
+    display: inline-block;
+    border-radius: 4px;
+    background-color: #27b79a;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.8rem;
+    font-weight: 700;
+    padding: 0.2rem 0.55rem;
+}
+
+.show-mini-btn:hover {
+    background-color: #1f9a82;
+}
+
+@media (max-width: 768px) {
+    .show-page-title {
+        font-size: 1.5rem;
+    }
+
+    .show-info-card h3 {
+        font-size: 1.05rem;
+    }
+
+    .show-info-table th,
+    .show-info-table td {
+        font-size: 0.95rem;
+    }
+
+    .show-vehicle-item {
+        font-size: 1.25rem;
+    }
+}
+
+/* Styles de la page voiture */
+.car-summary-grid {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    flex-wrap: wrap;
+}
+
+.car-summary-card {
+    width: min(100%, 180px);
+    border: 1px solid #aac8a1;
+    background-color: #dce9d8;
+    padding: 0.45rem 0.55rem;
+}
+
+.car-summary-card h3 {
+    margin: 0;
+    text-decoration: underline;
+    font-size: 1.75rem;
+    line-height: 1.1;
+    font-weight: 500;
+}
+
+.car-summary-card p {
+    margin: 0.45rem 0 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+.car-owner-section h3 {
+    margin: 0 0 0.75rem;
+    text-decoration: underline;
+    font-size: 2rem;
+    color: #111827;
+}
+
+@media (max-width: 768px) {
+    .car-summary-card {
+        width: 100%;
+        max-width: 220px;
+    }
+
+    .car-summary-card h3 {
+        font-size: 1.2rem;
+    }
+
+    .car-summary-card p {
+        font-size: 1.45rem;
+    }
+
+    .car-owner-section h3 {
+        font-size: 1.4rem;
+    }
+}
