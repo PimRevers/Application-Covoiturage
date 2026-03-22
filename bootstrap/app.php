@@ -16,11 +16,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->withMiddleware(function (Middleware $middleware): void {
         $middleware->alias([
             'employe.possede.voiture' => EmployePossedeVoiture::class,
-        ]);
-        $middleware->alias([
             'employe.appartient.campus' => EmployeAppartientCampus::class,
-        ]);
-        $middleware->alias([
             'vehicule.verif.nb.places' => VerifNbPlacesVoiture::class,
         ]);
     })
