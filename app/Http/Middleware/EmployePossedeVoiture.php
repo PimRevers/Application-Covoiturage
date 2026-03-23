@@ -16,10 +16,14 @@ class EmployePossedeVoiture
      */
     public function handle(Request $request, Closure $next): Response
     {
-        $employe = Employe::findorFail($request->route('employe'));
+        $employe = $request->route('employe');
 
-        if (!$employe || $employe->voitures()->count() === 0) {
-            return redirect()->route('employes.voiture.create', $request->route('employe'));
+        if (!$employe instanceof Employe) {
+            $employe = Employe::findOrFail($employe);
+        }
+
+        if ($employe->voitures()->count() === 0) {
+            return redirect()->route('employes.voiture.create', $employe->id);
         }
 
         return $next($request);

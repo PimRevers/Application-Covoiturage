@@ -16,9 +16,13 @@ class EmployeAppartientCampus
      */
     public function handle(Request $request, Closure $next): Response
     {
-        $employe = Employe::findorFail($request->route('employe'));
+        $employe = $request->route('employe');
 
-        if (!$employe || $employe->campuses()->count() === 0) {
+        if (!$employe instanceof Employe) {
+            $employe = Employe::findOrFail($employe);
+        }
+
+        if ($employe->campuses()->count() === 0) {
             return redirect()->route('employes.index')
                 ->with('error', 'L\'employé doit appartenir à au moins un campus pour accéder à cette page.');
         }

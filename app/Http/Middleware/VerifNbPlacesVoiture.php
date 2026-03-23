@@ -16,7 +16,7 @@ class VerifNbPlacesVoiture
      */
     public function handle(Request $request, Closure $next): Response
     {
-        $vehicule = Voiture::findorFail($request->route('vehicule'));
+        $vehicule = Voiture::find($request->route('vehicule'));
 
         if (!$vehicule) {
             return redirect()->route('employes.index');
