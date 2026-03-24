@@ -1,0 +1,732 @@
+name: Endpoints
+description: ''
+endpoints:
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: api/employes
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'GET /api/employes'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '[{"id":1,"nom":"Dupont","prenom":"Marie","email":"marie.dupont@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":2,"nom":"Martin","prenom":"Lucas","email":"lucas.martin@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":3,"nom":"Bernard","prenom":"Emma","email":"emma.bernard@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":4,"nom":"Petit","prenom":"Hugo","email":"hugo.petit@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":5,"nom":"Robert","prenom":"Chloe","email":"chloe.robert@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":6,"nom":"Richard","prenom":"Nathan","email":"nathan.richard@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":7,"nom":"Durand","prenom":"Lea","email":"lea.durand@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":8,"nom":"Moreau","prenom":"Tom","email":"tom.moreau@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":9,"nom":"Simon","prenom":"Jade","email":"jade.simon@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":10,"nom":"Laurent","prenom":"Enzo","email":"enzo.laurent@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"},{"id":11,"nom":"Test","prenom":"SansVoiture","email":"test.sansvoiture.20260321164203@example.com","created_at":"2026-03-21T16:42:03.000000Z","updated_at":"2026-03-21T16:42:03.000000Z"},{"id":12,"nom":"Schamberger","prenom":"Delpha","email":"lavon.leffler@example.org","created_at":"2026-03-23T21:25:32.000000Z","updated_at":"2026-03-23T21:25:32.000000Z"},{"id":13,"nom":"Satterfield","prenom":"Bradly","email":"kozey.elinor@example.org","created_at":"2026-03-23T21:25:33.000000Z","updated_at":"2026-03-23T21:25:33.000000Z"},{"id":14,"nom":"Renner","prenom":"Loyal","email":"rath.heath@example.org","created_at":"2026-03-23T21:25:33.000000Z","updated_at":"2026-03-23T21:25:33.000000Z"},{"id":15,"nom":"Schinner","prenom":"Darien","email":"lgaylord@example.org","created_at":"2026-03-23T21:25:33.000000Z","updated_at":"2026-03-23T21:25:33.000000Z"},{"id":16,"nom":"Wehner","prenom":"Nyasia","email":"candelario.huels@example.com","created_at":"2026-03-23T21:25:33.000000Z","updated_at":"2026-03-23T21:25:33.000000Z"},{"id":17,"nom":"Langosh","prenom":"Demetrius","email":"dashawn68@example.org","created_at":"2026-03-23T21:25:33.000000Z","updated_at":"2026-03-23T21:25:33.000000Z"},{"id":18,"nom":"Dietrich","prenom":"Cleora","email":"xconsidine@example.org","created_at":"2026-03-23T21:25:33.000000Z","updated_at":"2026-03-23T21:25:33.000000Z"},{"id":19,"nom":"Wuckert","prenom":"Kyler","email":"pbergnaum@example.org","created_at":"2026-03-23T21:25:33.000000Z","updated_at":"2026-03-23T21:25:33.000000Z"},{"id":20,"nom":"Waters","prenom":"Courtney","email":"margaretta.schimmel@example.com","created_at":"2026-03-23T21:25:33.000000Z","updated_at":"2026-03-23T21:25:33.000000Z"},{"id":21,"nom":"Cummings","prenom":"Christop","email":"lesly86@example.net","created_at":"2026-03-23T21:25:34.000000Z","updated_at":"2026-03-23T21:25:34.000000Z"},{"id":22,"nom":"Test","prenom":"CampusOKVoiture","email":"middleware.test.1@iut.fr","created_at":"2026-03-23T22:41:38.000000Z","updated_at":"2026-03-23T22:41:38.000000Z"},{"id":23,"nom":"Test","prenom":"CampusOKSansVoiture","email":"middleware.test.2@iut.fr","created_at":"2026-03-23T22:41:38.000000Z","updated_at":"2026-03-23T22:41:38.000000Z"},{"id":24,"nom":"Test","prenom":"SansCampus","email":"middleware.test.3@iut.fr","created_at":"2026-03-23T22:41:38.000000Z","updated_at":"2026-03-23T22:41:38.000000Z"}]'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/employes
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'POST /api/employes'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      nom:
+        custom: []
+        name: nom
+        description: 'Must not be greater than 255 characters.'
+        required: true
+        example: b
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      prenom:
+        custom: []
+        name: prenom
+        description: 'Must not be greater than 255 characters.'
+        required: true
+        example: 'n'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      email:
+        custom: []
+        name: email
+        description: 'Must be a valid email address. Must not be greater than 255 characters.'
+        required: true
+        example: ashly64@example.com
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      nom: b
+      prenom: 'n'
+      email: ashly64@example.com
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/employes/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'GET /api/employes/{employe}'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the employe.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"id":1,"nom":"Dupont","prenom":"Marie","email":"marie.dupont@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/employes/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'PUT/PATCH /api/employes/{employe}'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the employe.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      nom:
+        custom: []
+        name: nom
+        description: 'Must not be greater than 255 characters.'
+        required: false
+        example: b
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      prenom:
+        custom: []
+        name: prenom
+        description: 'Must not be greater than 255 characters.'
+        required: false
+        example: 'n'
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      email:
+        custom: []
+        name: email
+        description: 'Must be a valid email address. Must not be greater than 255 characters.'
+        required: false
+        example: ashly64@example.com
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      nom: b
+      prenom: 'n'
+      email: ashly64@example.com
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - DELETE
+    uri: 'api/employes/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'DELETE /api/employes/{employe}'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the employe.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: api/vehicules
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'GET /api/vehicules'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '[{"id":1,"modele":"Peugeot 208","nbr_places":5,"employe_id":1,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":2,"modele":"Renault Clio","nbr_places":5,"employe_id":3,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":3,"modele":"Toyota Yaris","nbr_places":5,"employe_id":3,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":4,"modele":"Volkswagen Golf","nbr_places":5,"employe_id":4,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":5,"modele":"Peugeot 3008","nbr_places":5,"employe_id":4,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":6,"modele":"Citroen C3","nbr_places":5,"employe_id":4,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":7,"modele":"Dacia Sandero","nbr_places":5,"employe_id":6,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":8,"modele":"Ford Fiesta","nbr_places":5,"employe_id":7,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":9,"modele":"Hyundai i20","nbr_places":5,"employe_id":7,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":10,"modele":"Kia Rio","nbr_places":5,"employe_id":9,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":11,"modele":"Skoda Fabia","nbr_places":5,"employe_id":10,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":12,"modele":"Seat Ibiza","nbr_places":5,"employe_id":10,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":13,"modele":"Nissan Micra","nbr_places":5,"employe_id":10,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"},{"id":14,"modele":"Ferrari","nbr_places":2,"employe_id":11,"created_at":"2026-03-21T16:47:47.000000Z","updated_at":"2026-03-21T16:47:47.000000Z"},{"id":15,"modele":"BusTest","nbr_places":9,"employe_id":1,"created_at":"2026-03-21T17:39:01.000000Z","updated_at":"2026-03-21T17:39:01.000000Z"},{"id":16,"modele":"BusTest","nbr_places":9,"employe_id":1,"created_at":"2026-03-21T17:39:18.000000Z","updated_at":"2026-03-21T17:39:18.000000Z"},{"id":17,"modele":"Clio Test","nbr_places":5,"employe_id":22,"created_at":"2026-03-23T22:41:38.000000Z","updated_at":"2026-03-23T22:41:38.000000Z"}]'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - POST
+    uri: api/vehicules
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'POST /api/vehicules'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters: []
+    cleanUrlParameters: []
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      modele:
+        custom: []
+        name: modele
+        description: 'Must not be greater than 255 characters.'
+        required: true
+        example: b
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      nbr_places:
+        custom: []
+        name: nbr_places
+        description: 'Must not be greater than 255.'
+        required: true
+        example: 22
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      employe_id:
+        custom: []
+        name: employe_id
+        description: 'The <code>id</code> of an existing record in the employes table.'
+        required: true
+        example: 16
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      modele: b
+      nbr_places: 22
+      employe_id: 16
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/vehicules/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'GET /api/vehicules/{vehicule}'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the vehicule.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"id":1,"modele":"Peugeot 208","nbr_places":5,"employe_id":1,"created_at":"2026-03-13T10:46:48.000000Z","updated_at":"2026-03-13T10:46:48.000000Z"}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - PUT
+      - PATCH
+    uri: 'api/vehicules/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'PUT/PATCH /api/vehicules/{vehicule}'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the vehicule.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters:
+      modele:
+        custom: []
+        name: modele
+        description: 'Must not be greater than 255 characters.'
+        required: false
+        example: b
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      nbr_places:
+        custom: []
+        name: nbr_places
+        description: 'Must not be greater than 255.'
+        required: false
+        example: 22
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+      employe_id:
+        custom: []
+        name: employe_id
+        description: 'The <code>id</code> of an existing record in the employes table.'
+        required: false
+        example: 16
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanBodyParameters:
+      modele: b
+      nbr_places: 22
+      employe_id: 16
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - DELETE
+    uri: 'api/vehicules/{id}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: 'DELETE /api/vehicules/{vehicule}'
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      id:
+        custom: []
+        name: id
+        description: 'The ID of the vehicule.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses: []
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/vehicules/{vehicule_id}/employe'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: |-
+        GET /api/vehicules/{vehicule}/employe
+        Récupérer le propriétaire d'un véhicule
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      vehicule_id:
+        custom: []
+        name: vehicule_id
+        description: 'The ID of the vehicule.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      vehicule_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"id":1,"nom":"Dupont","prenom":"Marie","email":"marie.dupont@example.com","created_at":"2026-03-12T21:11:46.000000Z","updated_at":"2026-03-12T21:11:46.000000Z"}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/vehicules/{vehicule_id}/trajets'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: |-
+        GET /api/vehicules/{vehicule}/trajets
+        Récupère tous les trajets pour un véhicule donné
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      vehicule_id:
+        custom: []
+        name: vehicule_id
+        description: 'The ID of the vehicule.'
+        required: true
+        example: 1
+        type: integer
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      vehicule_id: 1
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 500
+        content: |-
+          {
+              "message": "Server Error"
+          }
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
+  -
+    custom: []
+    httpMethods:
+      - GET
+    uri: 'api/vehicules/modele/{modele}'
+    metadata:
+      custom: []
+      groupName: Endpoints
+      groupDescription: ''
+      subgroup: ''
+      subgroupDescription: ''
+      title: |-
+        GET /api/vehicules/modele/{modele}
+        Lister tous les véhicules pour un modèle donné
+      description: ''
+      authenticated: false
+      deprecated: false
+    headers:
+      Content-Type: application/json
+      Accept: application/json
+    urlParameters:
+      modele:
+        custom: []
+        name: modele
+        description: 'The modele.'
+        required: true
+        example: architecto
+        type: string
+        enumValues: []
+        exampleWasSpecified: false
+        nullable: false
+        deprecated: false
+    cleanUrlParameters:
+      modele: architecto
+    queryParameters: []
+    cleanQueryParameters: []
+    bodyParameters: []
+    cleanBodyParameters: []
+    fileParameters: []
+    responses:
+      -
+        custom: []
+        status: 200
+        content: '{"modele":"architecto","nombre_vehicules":0,"vehicules":[]}'
+        headers:
+          cache-control: 'no-cache, private'
+          content-type: application/json
+          access-control-allow-origin: '*'
+        description: null
+    responseFields: []
+    auth: []
+    controller: null
+    method: null
+    route: null
